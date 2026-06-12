@@ -1,0 +1,20 @@
+.page-box {
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px;
+  position: relative;
+}
+
+.page-label {
+  position: absolute;
+  top: -14px;
+  left: 16px;
+  background: white;
+  padding: 0 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
